@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xique Xique Viagens - O Seu Sonho Começa Aqui</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- WELCOME SCREEN -->
+    <div id="welcomeScreen" class="welcome-screen">
+        <div class="welcome-content">
+            <span class="logo-text" style="font-size: 3rem; color: var(--white); text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">Xique Xique</span>
+            <h2 style="color: var(--white); margin: 1rem 0 2rem; font-weight: 300;">Pronto para embarcar?</h2>
+            <button id="btnStartTrip" class="btn-primary" style="font-size: 1.2rem; padding: 1rem 2rem; border-radius: 50px;">Começar Viagem</button>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="navbar glass">
+        <div class="logo">
+            <span class="logo-text">Xique Xique</span>
+            <span class="logo-sub">Turismo Sócio Ambiental</span>
+        </div>
+        <nav class="nav-links">
+            <a href="#quem-somos">Quem Somos</a>
+            <a href="#experiencias">Experiências</a>
+            <a href="#diferenciais">Diferenciais</a>
+            <a href="#planos">Planos</a>
+            <a href="#contato" class="btn-primary-outline">Fale Conosco</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION (Começo) -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="badge">Viagens Acessíveis & Sustentáveis</span>
+            <h1 class="title">A experiência<br>faz a <span class="highlight">mudança</span>.</h1>
+            <p class="subtitle">Seu sonho de viagem começa aqui. Damos o protagonismo que você merece, com facilidade de pagamento e foco no turismo regional.</p>
+            <div class="hero-actions">
+                <a href="#planos" class="btn-primary">Conhecer Nossos Planos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUEM SOMOS NÓS -->
+    <section class="quem-somos section-padding bg-light" id="quem-somos">
+        <div class="container contato-container">
+            <div class="contato-info reveal">
+                <span class="badge">Nossa Essência</span>
+                <h2>Quem Somos Nós?</h2>
+                <p>Somos uma agência de turismo socioambiental focada em democratizar o acesso a viagens no Nordeste. Acreditamos que todos merecem o protagonismo de viver novas experiências.</p>
+                <div class="info-item">
+                    <strong>Nossa Missão</strong>
+                    <p>Acessibilizar o direito de viajar e ser mais feliz, apoiando ativamente as metas sustentáveis (ODS 10 e 12 da ONU).</p>
+                </div>
+            </div>
+            <div class="reveal">
+                <div class="glass-dark" style="padding: 3rem; border-radius: 15px; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">O Turismo Transforma</h3>
+                    <p style="color: #ccc;">Ao viajar conosco, você não apenas realiza o seu sonho, mas apoia pequenos produtores, pousadas familiares e comunidades locais do nosso Sertão e Litoral.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIÊNCIAS -->
+    <section class="experiencias section-padding" id="experiencias">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">O Nosso Nordeste</span>
+                <h2>Nossas Experiências</h2>
+                <p>Descubra os destinos incríveis que preparamos para você viver o melhor do turismo regional.</p>
+            </div>
+            
+            <div class="exp-grid">
+                <div class="exp-card reveal">
+                    <div class="exp-img" style="background-image: url('assets/exp_litoral_1776539076654.png');"></div>
+                    <div class="exp-content">
+                        <h3>Litoral Nordestino</h3>
+                        <p>Praias paradisíacas, águas cristalinas e o sol que só o nosso Nordeste tem. Descanse e renove suas energias à beira-mar.</p>
+                    </div>
+                </div>
+                <div class="exp-card reveal">
+                    <div class="exp-img" style="background-image: url('assets/exp_sertao_1776539094670.png');"></div>
+                    <div class="exp-content">
+                        <h3>Imersão no Sertão</h3>
+                        <p>Cultura, raízes e a verdadeira essência da nossa terra. Conheça as tradições locais e apoie pequenos produtores da caatinga.</p>
+                    </div>
+                </div>
+                <div class="exp-card reveal">
+                    <div class="exp-img" style="background-image: url('assets/exp_serras_1776539126968.png');"></div>
+                    <div class="exp-content">
+                        <h3>Serras e Frio</h3>
+                        <p>Fuja do calor! Destinos nas montanhas com clima ameno, culinária impecável e paisagens verdes inesquecíveis.</p>
+                    </div>
+                </div>
+                <div class="exp-card reveal">
+                    <div class="exp-img" style="background-image: url('assets/exp_ecoturismo_1776539143259.png');"></div>
+                    <div class="exp-content">
+                        <h3>Ecoturismo</h3>
+                        <p>Conexão total com a natureza através de trilhas sustentáveis. Vivencie a beleza do meio ambiente preservado.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIFERENCIAIS (Meio) -->
+    <section class="diferenciais section-padding" id="diferenciais">
+        <div class="container">
+            <div class="section-header">
+                <h2>Por que a Xique Xique?</h2>
+                <p>Nossos valores e propósitos desenhados para você viajar mais.</p>
+            </div>
+            
+            <div class="cards-grid">
+                <div class="card card-feature reveal">
+                    <div class="card-icon">💸</div>
+                    <h3>Facilidade no Pagamento</h3>
+                    <p>Viagens pré-pagas no carnê. O orçamento além da viagem, para caber no seu bolso sem precisar de cartão.</p>
+                </div>
+                <div class="card card-feature reveal">
+                    <div class="card-icon">🤝</div>
+                    <h3>Programa de Apadrinhamento</h3>
+                    <p>Viaje com propósito. Promovemos inclusão e o turismo sustentável apoiando ações socioambientais locais.</p>
+                </div>
+                <div class="card card-feature reveal">
+                    <div class="card-icon">✈️</div>
+                    <h3>Terrestre ao Aéreo</h3>
+                    <p>Evoluímos com você. Da sua primeira viagem rodoviária regional até realizar o sonho de voar pelo Brasil inteiro.</p>
+                </div>
+                <div class="card card-feature reveal">
+                    <div class="card-icon">🏢</div>
+                    <h3>Parcerias B2B</h3>
+                    <p>Também atendemos empresas. Experiências corporativas com a mesma essência transformadora.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PLANOS PRÉ-PAGOS -->
+    <section class="planos section-padding bg-light" id="planos">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge badge-dark">A Revolução</span>
+                <h2>Nossos Planos Pré-Pagos</h2>
+                <p>Escolha o seu plano de pagamento recorrente (pré-pago) e garanta sua próxima experiência.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Plano P -->
+                <div class="pricing-card reveal">
+                    <div class="pricing-header">
+                        <h3>Plano P</h3>
+                        <div class="price">R$ 99<span>/mês</span></div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Acesso a destinos regionais básicos</li>
+                        <li>Viagens rodoviárias curtas</li>
+                        <li>Pagamento fácil no carnê</li>
+                    </ul>
+                    <a href="#contato" class="btn-primary-outline btn-select" data-plan="Plano P">Quero este</a>
+                </div>
+
+                <!-- Plano M -->
+                <div class="pricing-card popular reveal">
+                    <div class="popular-badge">Mais Escolhido</div>
+                    <div class="pricing-header">
+                        <h3>Plano M</h3>
+                        <div class="price">R$ 150<span>/mês</span></div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Destinos regionais premium (Litoral/Serras)</li>
+                        <li>Hospedagem inclusa (2 diárias)</li>
+                        <li>Pagamento fácil no carnê</li>
+                        <li>Prioridade nas reservas</li>
+                    </ul>
+                    <a href="#contato" class="btn-primary btn-select" data-plan="Plano M">Quero este</a>
+                </div>
+
+                <!-- Plano G -->
+                <div class="pricing-card reveal">
+                    <div class="pricing-header">
+                        <h3>Plano G</h3>
+                        <div class="price">R$ 199<span>/mês</span></div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Destinos nacionais incríveis</li>
+                        <li>Pacotes completos (Hospedagem + Passeios)</li>
+                        <li>Transição Terrestre para Aéreo</li>
+                        <li>Atendimento VIP e roteiro personalizado</li>
+                    </ul>
+                    <a href="#contato" class="btn-primary-outline btn-select" data-plan="Plano G">Quero este</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULÁRIO DE CONTATO (Fim) -->
+    <section class="contato section-padding" id="contato">
+        <div class="container contato-container">
+            <div class="contato-info reveal">
+                <h2>Aonde você quer chegar?</h2>
+                <p>Nossa equipe está pronta para dar o protagonismo da sua próxima viagem. Preencha os dados e entraremos em contato.</p>
+                <div class="info-item">
+                    <strong>Sócio Ambiental</strong>
+                    <p>Apoiamos as ODS 10 (Redução de Desigualdades) e 12 (Consumo Responsável).</p>
+                </div>
+            </div>
+            
+            <div class="contato-form glass-dark reveal">
+                <form id="leadForm">
+                    <div class="form-group">
+                        <label for="nome">Seu Nome Completo</label>
+                        <input type="text" id="nome" placeholder="Ex: Maria da Silva" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="whatsapp">WhatsApp</label>
+                        <input type="tel" id="whatsapp" placeholder="(00) 00000-0000" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="plano">Plano de Interesse</label>
+                        <select id="plano" required>
+                            <option value="">Selecione um plano...</option>
+                            <option value="Plano P">Plano P (R$ 99/mês)</option>
+                            <option value="Plano M">Plano M (R$ 150/mês)</option>
+                            <option value="Plano G">Plano G (R$ 199/mês)</option>
+                            <option value="Outro">Ainda não sei, quero conversar</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-primary btn-block">Enviar Mensagem</button>
+                    <div id="formFeedback" class="feedback-msg"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- AUDIO BACKGROUND -->
+    <audio id="bgMusic" loop>
+        <source src="assets/viagem-background.mp3.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- BOTAO DE SOM FLUTUANTE -->
+    <button id="soundToggle" class="sound-toggle-btn" aria-label="Ligar/Desligar Som">
+        🔊
+    </button>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">Xique Xique Viagens</div>
+            <p>Acessibilizamos o direito de viajar e ser mais feliz.</p>
+            <p class="copy">&copy; 2026 Xique Xique Viagens. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
